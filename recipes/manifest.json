@@ -53,6 +53,12 @@
       "slug": "swiss-zuercher-geschnetzeltes",
       "title": "Swiss Family Dinner Night",
       "country": "swiss"
+    },
+    {
+      "file": "usa-tomato-butternut-bisque.md",
+      "slug": "usa-tomato-butternut-bisque",
+      "title": "Creamy Tomato-Butternut Bisque – Comfort Night",
+      "country": "usa"
     }
   ]
 }
